@@ -1,10 +1,21 @@
 import torch
 from model import *
 from utils import *
+import os
+import gdown
 # ------------------------------------------------------------------
 # Config
 # ------------------------------------------------------------------
 MODEL_PATH = "models/SE3-PROTACs_final.pt"
+
+if not os.path.exists(MODEL_PATH):
+    os.makedirs("models", exist_ok=True)
+
+    gdown.download(
+        id="1NSW6PyEeSHriFTTVF8AhiYRicYdaj6-B",
+        output=MODEL_PATH,
+        quiet=False
+    )
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # ------------------------------------------------------------------

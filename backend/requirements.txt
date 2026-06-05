@@ -12,3 +12,5 @@ pandas
 fair-esm
 
 se3-transformer-pytorch
+
+gdown
