@@ -71,6 +71,7 @@ export default function RunModel() {
             <FileInput
               label="Target Sequence (.fa)"
               name="target_fa"
+              accept=".fa,.txt"
               onChange={updateFile}
               value={files.target_fa}
             />
@@ -78,6 +79,7 @@ export default function RunModel() {
             <FileInput
               label="E3 Ligase Sequence (.fa)"
               name="ligase_fa"
+              accept=".fa,.txt"
               onChange={updateFile}
               value={files.ligase_fa}
             />
@@ -85,6 +87,7 @@ export default function RunModel() {
             <FileInput
               label="Warhead SMILES (.smi)"
               name="target_smi"
+              accept=".smi"
               onChange={updateFile}
               value={files.target_smi}
             />
@@ -92,6 +95,7 @@ export default function RunModel() {
             <FileInput
               label="E3 Ligase Ligand SMILES (.smi)"
               name="ligase_smi"
+              accept=".smi"
               onChange={updateFile}
               value={files.ligase_smi}
             />
@@ -99,6 +103,7 @@ export default function RunModel() {
             <FileInput
               label="Linker SMILES (.smi)"
               name="linker_smi"
+              accept=".smi"
               onChange={updateFile}
               value={files.linker_smi}
             />
